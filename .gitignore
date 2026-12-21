@@ -1,4 +1,4 @@
-node_modules
+	node_modules
 
 # Web — Vite build + old Next artifacts
 web/dist
@@ -6,3 +6,18 @@ web/.next
 
 # API — Nest build output
 api/dist
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Local environment
+web/.env.local
